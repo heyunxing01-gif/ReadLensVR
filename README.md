@@ -1,6 +1,10 @@
 # ReadLensVR
 
-ReadLensVR shows which sequencing reads support a short DNA interval. Inspect individual mismatches, base quality scores, duplicate flags and fragment counts in a self-contained HTML report.
+ReadLensVR shows read alignments, mismatches, base quality scores and fragment depth across a short DNA interval in an offline HTML report.
+
+![ReadLensVR showing four pink T calls at position 17 and one orange C call at position 36 in the synthetic positive control](docs/images/synthetic-positive-control.png)
+
+**Synthetic positive control.** The Q30 filter retains all four G→T calls at position 17 (4/24 fragments) and excludes the Q10 A→C call at position 36 (0/23 fragments).
 
 [Download the interactive demo](https://github.com/heyunxing01-gif/ReadLensVR/releases/download/v0.1.0a1/ReadLensVR-synthetic-demo.html) and open it in a browser. The demo runs offline and contains only synthetic reads.
 
