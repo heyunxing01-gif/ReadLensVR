@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "readlensvr"
+version = "0.1.0a1"
+description = "Inspect mapped read support and base quality across a short reference interval"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+readlensvr = "readlensvr.__main__:main"
+
+[tool.setuptools]
+packages = ["readlensvr"]
