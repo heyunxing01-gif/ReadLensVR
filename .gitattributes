@@ -2,4 +2,6 @@
 *.sh text eol=lf
 *.sam text eol=lf
 *.fa text eol=lf
+*.fastq text eol=lf
+*.yml text eol=lf
 *.py text eol=lf

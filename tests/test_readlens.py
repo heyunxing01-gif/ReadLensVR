@@ -106,6 +106,15 @@ class Tests(unittest.TestCase):
     def test_embedded_data_escaped(self):
         self.assertNotIn("</script><img", render({"id":"</script><img src=a>"}))
 
+    def test_english_report(self):
+        html = render({})
+        self.assertIn('<html lang="en">', html)
+        for label in ("Spanning reads", "All reads", "Mismatch columns only",
+                      "Show base quality", "Hide duplicates", "Search by read ID",
+                      "No reads match your filters.", "How to read this report"):
+            self.assertIn(label, html)
+        self.assertNotRegex(html, r"[\u3000-\u303f\u3400-\u9fff\uf900-\ufaff\uff00-\uffef]")
+
     def test_demo_and_no_overwrite(self):
         out = self.root/"demo"
         cli = ["--reference",str(EX/"reference.fa"),"--alignment",str(EX/"reads.sam"),
